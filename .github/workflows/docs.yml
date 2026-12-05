@@ -23,6 +23,7 @@ jobs:
       # Node version comes from mise.toml.
       - uses: jdx/mise-action@v2
       - run: npm ci
+      - run: npm run check:screenshots
       - run: npx blume validate
       - run: npx blume build
       - uses: actions/upload-pages-artifact@v3
