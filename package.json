@@ -6,7 +6,8 @@
     "dev": "blume dev",
     "build": "blume build",
     "preview": "blume preview",
-    "doctor": "blume doctor"
+    "doctor": "blume doctor",
+    "check:screenshots": "node scripts/check-screenshots.mjs"
   },
   "dependencies": {
     "blume": "^2.2.5"
