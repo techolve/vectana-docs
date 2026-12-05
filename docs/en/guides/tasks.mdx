@@ -68,11 +68,11 @@ Tasks are grouped by due date into "Overdue", "This week", "Later" and "No due d
 
 ## Security tasks [#security]
 
-![Security tab](/screenshots/en/project-security.png)
+![Security → Tasks](/screenshots/en/project-security.png)
 
 A security task is **one upgrade of one package (or runtime)**. If axios has two vulnerabilities, both belong to one task. The package's EOL joins the same task.
 
-The project's "Security" tab lists the tasks and what is not a task yet.
+The project's "Security" → "Tasks" lists the tasks and what is not a task yet.
 
 ### Created automatically [#auto]
 
@@ -81,7 +81,7 @@ On every scan, a task is created automatically for:
 - open vulnerabilities **at or above the threshold** (including ones with unknown severity)
 - packages and runtimes **past their end of life (EOL)**
 
-Change the threshold at the top of the "Security" tab (HIGH or above by default). Only project managers can change it.
+Change the threshold at the top of "Security" → "Tasks" (HIGH or above by default). Only project managers can change it.
 
 When a task for the same package already exists, newly found vulnerabilities join it. Vulnerabilities below the threshold also join an open task of the same package.
 

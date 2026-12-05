@@ -9,7 +9,7 @@ Vectana looks up vulnerabilities affecting your registered versions in [OSV](htt
 
 ![Vulnerability list](/screenshots/en/vulnerabilities.png)
 
-"Vulnerabilities" in the sidebar lists findings across every project you can see. A project's "Vulnerabilities" tab shows only that project.
+"Vulnerabilities & EOL" in the sidebar lists findings across every project you can see (tabs at the top switch to "EOL" and "By organization"). You can also find a CVE or package from the `⌘K` (`Ctrl+K` on Windows) search. A project's "Security" → "Vulnerabilities" shows only that project.
 
 | Column | Meaning |
 | --- | --- |
@@ -75,7 +75,7 @@ When a finding is [resolved](#resolve-it) by upgrading the package, it leaves th
 
 ## Recommended upgrade
 
-When a package has several vulnerabilities, Vectana shows the version that fixes them all at once as the recommended upgrade. It appears under the package name in the vulnerability list, and in the "Upgrade to" column of the project's Packages tab.
+When a package has several vulnerabilities, Vectana shows the version that fixes them all at once as the recommended upgrade. It appears under the package name in the vulnerability list, and in the "Upgrade to" column of the project's "Security" → "Packages".
 
 - Open and acknowledged vulnerabilities count. Ignored ones do not
 - The recommendation is the newest of their fixed versions, which is the lowest version that fixes all of them

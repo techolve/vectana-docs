@@ -9,52 +9,31 @@ The dashboard summarizes **every project you can see**. Which projects those are
 
 ## Tasks
 
-Open tasks come first, overdue and soonest due at the top. Switch between "Mine", "Team" and "Unassigned". See [Tasks](/guides/tasks#dashboard) for details.
+Open tasks come first, overdue and soonest due at the top. Switch between "Mine", "Team" and "Unassigned"; each tab shows its count. When vulnerabilities are overdue, a link to them appears too. See [Tasks](/guides/tasks#dashboard) for details.
 
-## Summary cards
+## Open vulnerabilities
 
-Six cards sit below the tasks.
+On the right, the number of open vulnerabilities and a bar showing the share of each severity (CRITICAL, HIGH, MEDIUM, LOW). Below it:
 
-| Card | What it counts |
+| Item | What it counts |
 | --- | --- |
-| Projects | Projects you can see |
-| Packages | Packages registered across them |
-| CRITICAL / HIGH | Open vulnerabilities with CRITICAL or HIGH severity |
+| Overdue | Unresolved vulnerabilities past their due date |
 | End of life | Packages and runtimes that are no longer supported |
 | Ending soon | Those that will reach end of life soon (the window is set by an administrator) |
 
-The CRITICAL, HIGH and EOL cards turn colored when they're not zero. Click a card to open the [vulnerability](/guides/vulnerabilities) or [EOL](/guides/eol) list.
-
-Below them, three cards help you work through vulnerabilities.
-
-| Card | What it counts |
-| --- | --- |
-| Assigned to me (unresolved) | Open or acknowledged vulnerabilities assigned to you |
-| Overdue | Unresolved vulnerabilities past their due date. Colored when not zero |
-| Open and unassigned | Open vulnerabilities nobody is assigned to |
-
-Click a card to open the vulnerability list with that filter. See [Vulnerabilities](/guides/vulnerabilities#details-panel) for setting assignees and due dates.
+"See all" and each item open the [vulnerability](/guides/vulnerabilities) or [EOL](/guides/eol) list. See [Vulnerabilities](/guides/vulnerabilities#details-panel) for setting assignees and due dates.
 
 ## Project status
 
 For each project, the table shows open vulnerabilities by severity, EOL counts, the number of packages, and when it was last scanned.
 
-Projects are ordered by CRITICAL count, then HIGH, then EOL — the ones at the top are the ones to look at first.
-
-## Needs attention
-
-At the bottom, switch between two tabs:
-
-- **Vulnerabilities**: open vulnerabilities, highest severity first (up to 20). You can change their status right here
-- **EOL**: packages and runtimes that have ended or are ending soon (up to 20)
-
-To see everything, open "Vulnerabilities" or "EOL" in the sidebar.
+Projects are ordered by CRITICAL count, then HIGH, then EOL — the ones at the top are the ones to look at first. "See all" opens the project list.
 
 ## Organization dashboard [#org]
 
 ![Organization dashboard](/screenshots/en/org-dashboard.png)
 
-"By organization" in the sidebar lists these numbers per company and department. A department's numbers include its sub-departments.
+Open "Vulnerabilities & EOL" in the sidebar and pick the "By organization" tab at the top to list these numbers per company and department. A department's numbers include its sub-departments.
 
 | Column | Meaning |
 | --- | --- |

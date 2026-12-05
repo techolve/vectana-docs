@@ -1,6 +1,6 @@
 ---
 title: Projects
-description: Create projects, understand stages and tabs, assign members and project roles, and change or delete a project.
+description: Create projects, move through stages, find your way around the project page, assign members and project roles, and change or delete a project.
 ---
 
 In Vectana you create a **project** for each system or deal. One project follows the work from the first inquiry through development and maintenance. Packages, runtimes, notification targets and estimates all belong to a project.
@@ -23,7 +23,7 @@ Go to "Projects" in the sidebar and press "New project".
 
 Whoever creates the project becomes its **owner**.
 
-## Stages and tabs [#stages]
+## Stages [#stages]
 
 ![Project overview tab](/screenshots/en/project-overview.png)
 
@@ -44,6 +44,24 @@ Until a project is ordered (a deal), only sales, administrators and its members 
 
 Sales and administrators change the stage. Project owners can move between Won, In development and Maintenance only (for example to Maintenance after delivery).
 
+### Move a project along [#stage-change]
+
+The top of the "Overview" tab shows the stages from left to right. The current one is marked "Now", and "Won" shows the order date.
+
+- Under it, "Next: …" explains the next stage; press "Move to …" to go there
+- Click any stage in the track to move straight to it (including back)
+- "Put on hold" and "Mark as lost" at the top right stop the project. When marking it lost you can record the reason and competitor. "Reopen the deal" brings an on-hold or lost project back
+
+![Mark as won](/screenshots/en/stage-win.png)
+
+Moving to "Won" opens the "Mark as won" dialog.
+
+1. Pick the accepted estimate. Its amount is recorded as the order amount and the estimate becomes "Won"
+2. Check the order date and method
+3. Leave "Plan one invoice" checked to plan one invoice for the full amount at the end of next month. You can split it later ([Billing](/guides/billing))
+
+Once won, the "Tasks" and "Security" tabs move to the front of the project page.
+
 The project list switches between "Table" and "Pipeline"; the Deals tab opens as a pipeline. The pipeline shows one column per stage; drag a card to another column to change its stage. Cards whose next action is overdue turn red. See [Sales: customers and estimates](/guides/sales) for the sales side.
 
 :::note
@@ -52,30 +70,27 @@ Partner (BP) users can't create projects.
 
 ## The project page
 
-![Project page (Vulnerabilities tab)](/screenshots/en/project-vulns.png)
+![Project page (Security → Vulnerabilities)](/screenshots/en/project-vulns.png)
 
-The top of a project shows its stage, customer, company, department and open vulnerability and EOL counts. Tabs switch between:
+The top of a project shows its name and stage, then the customer, manager and period. There are five tabs; "Security", "Sales & money" and "Settings" have sections inside them.
 
 | Tab | Contents |
 | --- | --- |
-| Overview | Customer, method, manager, period and sales owner, plus order amount or deal status. Change them with "Edit" |
+| Overview | Stage, customer, description, method, manager, period and sales owner, plus order amount or deal status. Change them with "Edit" |
 | Tasks | Tasks on a Gantt chart, board or list ([Tasks](/guides/tasks)) |
-| Security | Package and runtime upgrade tasks, and vulnerabilities and EOL not yet tasks ([Security tasks](/guides/tasks#security)) |
-| Estimates | The project's estimates ([Sales: customers and estimates](/guides/sales#estimates)). Hidden from partner (BP) users |
-| Vulnerabilities | Vulnerabilities found in this project ([Vulnerabilities](/guides/vulnerabilities)) |
-| EOL | Support status of packages and runtimes, and runtime registration ([End of life](/guides/eol)) |
-| Packages | Packages to watch and lockfile import ([Registering packages](/guides/packages)) |
-| Members | People assigned to the project |
-| Notifications (Webhook) | Discord and Slack notifications (managers only) |
-| Settings | Name, description, department, and deletion (managers only) |
+| Security | "Tasks" ([Security tasks](/guides/tasks#security)), "Vulnerabilities" ([Vulnerabilities](/guides/vulnerabilities)), "EOL" ([End of life](/guides/eol)) and "Packages" ([Registering packages](/guides/packages)) |
+| Sales & money | "Estimates & billing" ([Sales: customers and estimates](/guides/sales#estimates)), "Deal notes" and "Estimate vs actual" ([Timesheet](/guides/timesheet)). Hidden from partner (BP) users |
+| Settings | "General", "Members", "GitHub & GitLab" ([Repositories](/guides/repositories)), "Notifications (Webhook)" ([Notifications](/guides/notifications)) and "CI" ([CI](/guides/ci)). Everything except Members is for managers only |
 
-"Scan now" at the top right checks everything immediately instead of waiting for the next scheduled check.
+Before a project is won, "Sales & money" comes right after "Overview"; once won, "Tasks" and "Security" move to the front.
+
+"Scan" at the top right checks everything immediately instead of waiting for the next scheduled check. The "⋯" menu pins the project to the sidebar and opens its settings.
 
 ## Members and roles
 
-![Members tab](/screenshots/en/project-members.png)
+![Settings → Members](/screenshots/en/project-members.png)
 
-Assign people on the "Members" tab: search by name or email, pick a role and add them.
+Assign people under "Settings" → "Members": search by name or email, pick a role and add them.
 
 | Role | Can |
 | --- | --- |
@@ -89,6 +104,6 @@ Company admins, group admins and the department's heads can do everything an own
 
 ## Change or delete a project
 
-On the "Settings" tab you can change the name, description and department. Change the stage, method, manager and period with "Edit" on the "Overview" tab.
+Under "Settings" → "General" you can change the name, description and department. Change the stage from the stage track on the "Overview" tab, and the method, manager and period with "Edit" there.
 
 To delete a project, type its name to confirm. Its packages, runtimes, findings and webhooks are deleted too, and this can't be undone.

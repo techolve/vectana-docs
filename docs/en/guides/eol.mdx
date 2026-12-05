@@ -9,6 +9,8 @@ Frameworks and languages that have reached end of life no longer get security fi
 
 ![EOL list](/screenshots/en/eol.png)
 
+Open "Vulnerabilities & EOL" in the sidebar and pick the "EOL" tab at the top to list end-of-life items across every project you can see.
+
 | Status | Meaning |
 | --- | --- |
 | End of life | Support has ended. Plan a move to a newer release |
@@ -26,9 +28,9 @@ Versions are matched to their release cycle: Next.js 16.4.3 belongs to the "16" 
 
 ## Register runtimes
 
-![Project EOL tab](/screenshots/en/project-eol.png)
+![Security → EOL](/screenshots/en/project-eol.png)
 
-Languages, databases and operating systems don't appear in lockfiles, so register them as **runtimes** on the project's "EOL" tab.
+Languages, databases and operating systems don't appear in lockfiles, so register them as **runtimes** under the project's "Security" → "EOL".
 
 <Steps>
   <Step title="Find the product">
@@ -43,7 +45,7 @@ It's checked right away; the result can take a few seconds to appear. Press "Re-
 
 ## Import mise.toml and .tool-versions
 
-Drop a [mise](https://mise.jdx.dev/) `mise.toml` (or `.mise.toml`, `mise.local.toml`) or an asdf `.tool-versions` file on the "Packages" tab, and the tools listed under `[tools]` are registered as runtimes.
+Drop a [mise](https://mise.jdx.dev/) `mise.toml` (or `.mise.toml`, `mise.local.toml`) or an asdf `.tool-versions` file on "Security" → "Packages", and the tools listed under `[tools]` are registered as runtimes.
 
 ```toml mise.toml
 [tools]
