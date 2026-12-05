@@ -3,11 +3,11 @@ title: Registering packages
 description: Add packages to watch by hand, or import them from lockfiles, SBOMs and mise.toml.
 ---
 
-Vulnerability and EOL checks run against the package versions registered in a project. Register them on the project's "Packages" tab.
+Vulnerability and EOL checks run against the package versions registered in a project. Register them under the project's "Security" → "Packages".
 
 ## Import a lockfile or SBOM (recommended)
 
-![Packages tab](/screenshots/en/project-packages.png)
+![Security → Packages](/screenshots/en/project-packages.png)
 
 Drag and drop a lockfile or SBOM onto the drop area, or click it to choose files. You can import several files at once. CI can also send them automatically ([Register from CI](/guides/ci)).
 
@@ -67,4 +67,4 @@ The list shows each package's ecosystem, name, version, source (manual or the fi
 
 - Right after you add or import packages
 - On a schedule (every 6 hours by default; the interval is a server setting)
-- When you press "Scan now" on the project page
+- When you press "Scan" on the project page

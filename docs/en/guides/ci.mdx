@@ -11,9 +11,9 @@ On GitHub or GitLab, [linking the repository](/guides/repositories) imports lock
 
 ## Issue an API token
 
-![CI tab](/screenshots/en/project-tokens.png)
+![Settings → CI](/screenshots/en/project-tokens.png)
 
-Tokens are issued on the project's "CI" tab. The tab is shown only to people who can manage the project (project owners, company admins, department heads and group admins).
+Tokens are issued under the project's "Settings" → "CI". This section is shown only to people who can manage the project (project owners, company admins, department heads and group admins).
 
 1. Under "Issue an API token", enter what it's for (for example `GitHub Actions`)
 2. Pick an expiry (30 days / 90 days / 1 year / never)
@@ -40,7 +40,7 @@ Content-Type: multipart/form-data
 | `file` | A lockfile or SBOM (required). See [Registering packages](/guides/packages) for the formats |
 | `source` | A name for where it comes from (optional; up to 80 letters, digits and `._/@+-`). Defaults to the file name |
 
-The project ID is in the project page URL (`/projects/detail/?id=...`) and in the example on the "CI" tab.
+The project ID is in the project page URL (`/projects/detail/?id=...`) and in the example under "CI".
 
 ```bash
 curl -fsS -X POST \

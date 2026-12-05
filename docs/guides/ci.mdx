@@ -11,9 +11,9 @@ GitHub・GitLab を使っているなら、[リポジトリを連携](/guides/re
 
 ## API トークンを発行する
 
-![CI 連携タブ](/screenshots/ja/project-tokens.png)
+![設定 → CI 連携](/screenshots/ja/project-tokens.png)
 
-プロジェクトの「CI 連携」タブで発行します。このタブはプロジェクトを管理できる人（プロジェクトのオーナー、会社管理者、部署長、グループ管理者）にだけ表示されます。
+プロジェクトの「設定」タブの「CI 連携」で発行します。この項目はプロジェクトを管理できる人（プロジェクトのオーナー、会社管理者、部署長、グループ管理者）にだけ表示されます。
 
 1. 「API トークンを発行」に用途（例: `GitHub Actions`）を入力します
 2. 有効期限を選びます（30 日 / 90 日 / 1 年 / 無期限）
@@ -40,7 +40,7 @@ Content-Type: multipart/form-data
 | `file` | lockfile または SBOM（必須）。対応形式は[パッケージの登録](/guides/packages)を参照 |
 | `source` | 取り込み元の名前（省略可。英数字と `._/@+-` で 80 文字以内）。省略するとファイル名になります |
 
-プロジェクト ID は、プロジェクト画面の URL（`/projects/detail/?id=...`）や「CI 連携」タブの例に入っています。
+プロジェクト ID は、プロジェクト画面の URL（`/projects/detail/?id=...`）や「CI 連携」の例に入っています。
 
 ```bash
 curl -fsS -X POST \

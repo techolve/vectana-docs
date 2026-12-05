@@ -9,6 +9,8 @@ description: パッケージとランタイムのサポート終了を確認す�
 
 ![EOL の一覧](/screenshots/ja/eol.png)
 
+サイドバーの「脆弱性・EOL」を開き、上部の「EOL」タブを選ぶと、見えているプロジェクト全体の EOL を一覧できます。
+
 | 状態 | 意味 |
 | --- | --- |
 | サポート終了 | サポート期限を過ぎています。新しい系統への移行が必要です |
@@ -26,9 +28,9 @@ description: パッケージとランタイムのサポート終了を確認す�
 
 ## ランタイムを登録する
 
-![プロジェクトの EOL タブ](/screenshots/ja/project-eol.png)
+![セキュリティ → EOL](/screenshots/ja/project-eol.png)
 
-言語・データベース・OS など、lockfile には出てこないものは**ランタイム**として登録します。プロジェクトの「EOL」タブで登録します。
+言語・データベース・OS など、lockfile には出てこないものは**ランタイム**として登録します。プロジェクトの「セキュリティ」タブの「EOL」で登録します。
 
 <Steps>
   <Step title="製品を検索する">
@@ -43,7 +45,7 @@ description: パッケージとランタイムのサポート終了を確認す�
 
 ## mise.toml・.tool-versions から取り込む
 
-[mise](https://mise.jdx.dev/) の `mise.toml`（`.mise.toml`・`mise.local.toml` も可）や、asdf の `.tool-versions` を「パッケージ」タブにドロップすると、`[tools]` に書かれたツールがランタイムとして登録されます。
+[mise](https://mise.jdx.dev/) の `mise.toml`（`.mise.toml`・`mise.local.toml` も可）や、asdf の `.tool-versions` を「セキュリティ」→「パッケージ」にドロップすると、`[tools]` に書かれたツールがランタイムとして登録されます。
 
 ```toml mise.toml
 [tools]
