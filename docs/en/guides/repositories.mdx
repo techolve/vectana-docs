@@ -78,6 +78,8 @@ The issue body holds the task's description and a link back to the task. Issues 
 
 Fields only Vectana has (estimated hours, points, due date, dependencies, progress) are not sent.
 
+With several repositories linked, see [Several repositories](#multiple) for where issues go.
+
 ### GitHub / GitLab → Vectana
 
 Creating or changing an issue updates its task:
@@ -96,13 +98,31 @@ Write `Closes #12`, `Fixes #12` or `Resolves #12` in a pull request's (merge req
 
 A sprint created in Vectana creates a milestone of the same name (or uses an existing one with that name). Name, end date, goal and closing the sprint follow.
 
-Milestones created on GitHub or GitLab become planned sprints. Close sprints in Vectana, since that freezes the points and returns unfinished tasks to the backlog.
+With several repositories linked, the milestone is created in the first linked repository. When an issue of another repository joins the sprint, that repository gets a milestone of the same name too, and changes reach every one of them.
+
+Milestones created on GitHub or GitLab become planned sprints. Milestones of the same name in several repositories become one sprint. Close sprints in Vectana, since that freezes the points and returns unfinished tasks to the backlog.
 
 ## Issues for security tasks [#security]
 
 When a [security task](/guides/tasks#security) is created automatically, an issue labeled `security` is opened. When every vulnerability is resolved and the task completes itself, the issue is closed.
 
+The issue opens in the repository whose lockfile lists the package (or runtime). See [Several repositories](#multiple).
+
 To keep them out of the repository, turn off **Open issues for security tasks created automatically** on the link.
+
+## Several repositories [#multiple]
+
+A project can link several repositories (say, a frontend and a backend), GitHub and GitLab mixed. Lockfile import, webhooks and issue sync run per repository.
+
+A new task's issue goes to:
+
+| Task | Repository |
+| --- | --- |
+| A repository was picked | That repository |
+| Security task | The repository the package (or runtime) was imported from. If that repository does not open issues, or the package was entered by hand, as in the next row |
+| Anything else | The first linked repository that opens issues |
+
+Pick the repository under **Issue repository** in the task dialog. The field shows only when two or more repositories open issues and the task has no issue yet. Picking one for a task made before linking opens its issue right away. Once the issue exists, its repository is fixed.
 
 ## Lockfiles and SBOMs [#files]
 
