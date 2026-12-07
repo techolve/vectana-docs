@@ -20,6 +20,9 @@ const walk = (dir) =>
     return statSync(path).isDirectory() ? walk(path) : [path];
   });
 
+if (manifest.platform !== "darwin") {
+  errors.push(`manifest.json: taken on ${manifest.platform ?? "an unknown platform"}, not macOS, so the fonts differ from the app readers see`);
+}
 if (manifest.dirty) errors.push("manifest.json: taken from a working tree with uncommitted changes");
 
 const files = walk(shots).filter((f) => !f.endsWith("manifest.json"));
