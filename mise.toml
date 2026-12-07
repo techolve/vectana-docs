@@ -16,3 +16,7 @@ run = "npm run build"
 [tasks.check]
 description = "Validate content, links and translations"
 run = "npx blume check"
+
+[tasks."check:screenshots"]
+description = "Check that every image is a real capture listed in public/screenshots/manifest.json"
+run = "npm run check:screenshots"
